@@ -1,183 +1,241 @@
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=900&color=24292F&vCenter=true&multiline=true&repeat=true&width=520&height=84&lines=%3E+Bem-vindo+ao+meu+GitHub!;%3E+Explorando+tecnologia%2C+construindo+projetos;%3E+e+aprendendo+algo+novo+todo+dia.+_">
-  <img alt="Bem-vindo ao meu GitHub! Explorando tecnologia, construindo projetos e aprendendo algo novo todo dia." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=900&color=C9D1D9&vCenter=true&multiline=true&repeat=true&width=520&height=84&lines=%3E+Bem-vindo+ao+meu+GitHub!;%3E+Explorando+tecnologia%2C+construindo+projetos;%3E+e+aprendendo+algo+novo+todo+dia.+_">
-</picture>
-
-</div>
+<!--
+  DIEGO TRUJILLO | GITHUB PROFILE README
+  Monochrome dashboard — black, white and gray
+-->
 
 <table>
 <tr>
+<td width="28%" valign="top" align="center">
 
-<!-- ═══════════════ BARRA LATERAL ═══════════════ -->
-<td width="28%" valign="top">
+<img src="https://github.com/diegotrujillo011.png" width="180" style="border-radius:50%;" />
 
-<p align="center">
-  <img src="https://github.com/diegotrujillo011.png?size=360" width="190" alt="Foto de perfil de Diego Trujillo" />
-</p>
+# Diego Trujillo
 
-<h2 align="center">Diego Trujillo</h2>
+@diegotrujillo011
 
-<p align="center"><sub>@diegotrujillo011</sub></p>
+**ADS Student · FIAP**
 
-<hr />
+Developer in progress.
 
-<p>
-  <b>Estudante de ADS · FIAP</b><br />
-  <i>Desenvolvedor em formação...</i>
-</p>
+---
 
-<hr />
+📍 Brazil
 
-<p>
-  <sub><b>LOCALIZAÇÃO</b></sub><br />
-  Brasil
-</p>
+🎓 Análise e Desenvolvimento de Sistemas
 
-<p>
-  <sub><b>FORMAÇÃO</b></sub><br />
-  Análise e Desenvolvimento de Sistemas, FIAP · 2º semestre
-</p>
+🌐 Portuguese · English · Spanish
 
-<p>
-  <sub><b>IDIOMAS</b></sub><br />
-  Português · English · Español
-</p>
+<a href="https://www.linkedin.com/in/diego-trujillo-3441b9380/">
+<img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000" />
+</a>
 
-<p>
-  <sub><b>LINKS</b></sub><br />
-  <a href="https://www.linkedin.com/in/diego-trujillo-3441b9380">LinkedIn</a><br />
-  <a href="https://github.com/diegotrujillo011">GitHub</a>
-</p>
-
-<p align="center">
-  <img src="https://images.weserv.nl/?url=raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/25.png&filt=greyscale" width="96" alt="Pikachu em tons de cinza" />
-</p>
+<a href="https://github.com/diegotrujillo011">
+<img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
+</a>
 
 </td>
 
-<!-- ═══════════════ ÁREA PRINCIPAL ═══════════════ -->
 <td width="72%" valign="top">
 
-<!-- Sobre mim -->
-<h3>Sobre mim</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=FFFFFF&background=0D1117&center=false&vCenter=true&width=650&height=100&lines=Welcome+to+my+GitHub!;Building+projects+and+learning;Turning+ideas+into+code." alt="Animated welcome banner" />
+
+<h2>Welcome to my GitHub Hub</h2>
+
+<p>Exploring technology, developing projects and constantly learning new things.</p>
 
 <p>
-  Sou o Diego, estudante do 2º semestre de Análise e Desenvolvimento de Sistemas na FIAP.
-  Aprendo construindo: cada checkpoint vira um jeito de entender como as peças se encaixam, seja uma API que responde, um banco que guarda o que importa ou uma tela que mostra o resultado.
+  <img src="https://img.shields.io/badge/FIAP-Student-FFFFFF?style=flat-square&labelColor=111111" />
+  <img src="https://img.shields.io/badge/ADS-2nd%20Semester-FFFFFF?style=flat-square&labelColor=111111" />
+  <img src="https://img.shields.io/badge/Developer-In%20Progress-FFFFFF?style=flat-square&labelColor=111111" />
 </p>
 
-<p>
-  Gosto de APIs e bancos de dados e venho saindo de Python e Java em direção a React e TypeScript.
-  Quando o projeto é meu, costuma ter Pokémon no meio.
-</p>
+</td>
+</tr>
+</table>
 
-<!-- Números do GitHub -->
+---
+
+## <img src="https://img.shields.io/badge/01-ABOUT%20ME-FFFFFF?style=flat-square&labelColor=111111" />
+
+Olá! Sou o Diego, estudante de **Análise e Desenvolvimento de Sistemas na FIAP**.
+
+Tenho interesse em desenvolvimento de software e gosto de aprender colocando a mão na massa. Ao longo da minha formação, venho desenvolvendo projetos acadêmicos e pessoais que me permitem explorar diferentes tecnologias, trabalhar com APIs, bancos de dados e desenvolvimento de aplicações.
+
+Atualmente, estou ampliando meus conhecimentos em Python, Java, desenvolvimento web e integração de sistemas.
+
+Acredito que cada projeto é uma oportunidade de aprender algo novo e evoluir como desenvolvedor.
+
+---
+
+## <img src="https://img.shields.io/badge/02-GITHUB%20STATISTICS-FFFFFF?style=flat-square&labelColor=111111" />
+
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdiegotrujillo011&query=%24.public_repos&label=REPOSIT%C3%93RIOS&color=21262d&labelColor=0d1117&style=for-the-badge" alt="Repositórios" />
-  <img src="https://img.shields.io/github/followers/diegotrujillo011?label=SEGUIDORES&color=21262d&labelColor=0d1117&style=for-the-badge" alt="Seguidores" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdiegotrujillo011&query=%24.following&label=SEGUINDO&color=21262d&labelColor=0d1117&style=for-the-badge" alt="Seguindo" />
-</p>
-
-<!-- Contribuições -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=diegotrujillo011&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&area=true&area_color=30363d&hide_border=true&radius=10&custom_title=Contribui%C3%A7%C3%B5es" width="100%" alt="Gráfico de contribuições" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=diegotrujillo011&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BDBDBD&icon_color=FFFFFF&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diegotrujillo011&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BDBDBD" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=diegotrujillo011&show_icons=true&count_private=true&bg_color=0d1117&border_color=30363d&title_color=e6edf3&text_color=9da7b1&icon_color=8b949e&border_radius=10" width="49%" alt="Estatísticas do GitHub" />
-  <img src="https://streak-stats.demolab.com?user=diegotrujillo011&theme=dark&background=0d1117&border=30363d&stroke=30363d&ring=8b949e&fire=c9d1d9&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=c9d1d9&sideLabels=9da7b1&dates=6e7681&border_radius=10" width="49%" alt="Sequência de contribuições" />
+  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=diegotrujillo011&theme=transparent&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=BDBDBD&dates=888888" />
 </p>
 
-<!-- Tecnologias -->
-<h3>Tech Stack</h3>
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=diegotrujillo011&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" />
+</p>
+
+---
+
+## <img src="https://img.shields.io/badge/03-TECH%20STACK-FFFFFF?style=flat-square&labelColor=111111" />
+
+### Programming languages
 
 <p>
-  <sub><b>BASE</b></sub><br />
-  <img src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-21262d?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML-21262d?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-21262d?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/SQL%20%2F%20Oracle-21262d?style=flat-square&logo=oracle&logoColor=white" alt="SQL / Oracle" />
-  <img src="https://img.shields.io/badge/APIs-21262d?style=flat-square" alt="APIs" />
-  <img src="https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-21262d?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=FFFFFF" />
 </p>
+
+### Front-end
 
 <p>
-  <sub><b>JÁ USEI EM PROJETOS</b></sub><br />
-  <img src="https://img.shields.io/badge/FastAPI-21262d?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-21262d?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Tailwind-111111?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF" />
 </p>
+
+### Back-end, databases & tools
 
 <p>
-  <sub><b>EM APRENDIZADO</b></sub><br />
-  <img src="https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Spring_Boot-111111?style=for-the-badge&logo=springboot&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Oracle-111111?style=for-the-badge&logo=oracle&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FFFFFF" />
 </p>
 
-<!-- Projetos -->
-<h3>Featured Projects</h3>
+<sub>Technologies used in academic and personal projects, with different levels of experience. Always learning and improving.</sub>
 
-<table width="100%">
+---
+
+## <img src="https://img.shields.io/badge/04-FEATURED%20PROJECTS-FFFFFF?style=flat-square&labelColor=111111" />
+
+<table>
 <tr>
-
 <td width="33%" valign="top">
-  <img src="https://images.weserv.nl/?url=raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png&filt=greyscale" width="32" alt="Pokébola" /><br />
-  <b>pokemon-api</b><br /><br />
-  API RESTful para cadastrar os pokémons capturados, com CRUD completo e deploy em Docker. Um front-end retrô em React consome a API e busca imagem, tipos e som na PokeAPI.<br /><br />
-  <sub>Java · Spring Boot · Oracle · Docker · React</sub><br /><br />
-  <a href="https://github.com/diegotrujillo011/pokemon-api">Ver repositório →</a>
-</td>
 
+<h3>Pokémon API</h3>
+
+<a href="https://github.com/diegotrujillo011/pokemon-api">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
+</a>
+
+A Pokémon management application with a REST API built using Java and Spring Boot, connected to an Oracle database.
+
+Features a React front-end integrated with PokéAPI.
+
+**Technologies**
+
+`Java` `Spring Boot` `React` `Oracle` `Docker`
+
+</td>
 <td width="33%" valign="top">
-  <img src="https://images.weserv.nl/?url=cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/26bd.png&filt=greyscale&w=32" width="32" alt="Bola de futebol" /><br />
-  <b>cp5_futebol</b><br /><br />
-  Pipeline que busca os jogos do Brasileirão na API da ESPN e salva no Oracle. Monta a classificação e permite navegar pelas rodadas e buscar partidas por time.<br /><br />
-  <sub>Python · requests · API da ESPN · Oracle</sub><br /><br />
-  <a href="https://github.com/diegotrujillo011/cp5_futebol">Ver repositório →</a>
-</td>
 
+<h3>CP5 Futebol</h3>
+
+<a href="https://github.com/diegotrujillo011/cp5_futebol">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
+</a>
+
+A Python project that collects Brazilian football match data from ESPN and stores it in an Oracle database.
+
+Includes match navigation, team searches and league standings.
+
+**Technologies**
+
+`Python` `Requests` `ESPN API` `Oracle SQL`
+
+</td>
 <td width="33%" valign="top">
-  <img src="https://images.weserv.nl/?url=raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/master-ball.png&filt=greyscale" width="32" alt="Master Ball" /><br />
-  <b>pokemon-14-0</b><br /><br />
-  Jogo web: draft de 6 Pokémon e 13 batalhas automáticas contra treinadores, simuladas pelo Pokémon Showdown. Feito em dupla com Enzo Nukui.<br /><br />
-  <sub>React · TypeScript · FastAPI · PostgreSQL · Node.js</sub><br /><br />
-  <a href="https://github.com/diegotrujillo011/pokemon-14-0">Ver repositório →</a> · <a href="https://pokemon-14-0.vercel.app">Jogar</a>
-</td>
 
+<h3>Pokémon 14-0</h3>
+
+<a href="https://github.com/diegotrujillo011/pokemon-14-0">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
+</a>
+
+A Pokémon draft and battle challenge developed with a friend. Build a team of six Pokémon and face 13 consecutive battles.
+
+Includes an automated battle engine, rankings and Hall of Fame.
+
+**Technologies**
+
+`Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `Node.js`
+
+</td>
 </tr>
 </table>
 
-<!-- Idiomas -->
-<h3>Idiomas</h3>
+<p align="center">
+  <a href="https://pokemon-14-0.vercel.app/">
+    <img src="https://img.shields.io/badge/PLAY%20POK%C3%89MON%2014--0-FFFFFF?style=for-the-badge&logo=vercel&logoColor=000000" />
+  </a>
+</p>
 
-<table width="100%">
-<tr>
+---
 
-<td width="33%" valign="top">
-  <b>🇧🇷 Português</b><br /><br />
-  <sub>Estudante de ADS na FIAP, no 2º semestre. Aprendo na prática, com APIs, bancos de dados e projetos próprios, e gosto de transformar cada checkpoint em algo que funciona.</sub>
-</td>
+## <img src="https://img.shields.io/badge/05-LANGUAGES-FFFFFF?style=flat-square&labelColor=111111" />
 
-<td width="33%" valign="top">
-  <b>🇺🇸 English</b><br /><br />
-  <sub>Systems Analysis and Development student at FIAP, in my second semester. I learn by building, with APIs, databases and side projects, and I like turning every assignment into something that works.</sub>
-</td>
+<details open>
+<summary><b>🇧🇷 Português</b></summary>
 
-<td width="33%" valign="top">
-  <b>🇪🇸 Español</b><br /><br />
-  <sub>Estudiante de Análisis y Desarrollo de Sistemas en la FIAP, en el segundo semestre. Aprendo haciendo, con APIs, bases de datos y proyectos propios, y me gusta convertir cada tarea en algo que funciona.</sub>
-</td>
+Sou estudante de Análise e Desenvolvimento de Sistemas na FIAP, interessado em programação, desenvolvimento de software e tecnologia.
 
-</tr>
-</table>
+Gosto de aprender por meio de projetos práticos, explorar novas ferramentas e descobrir como diferentes tecnologias podem trabalhar juntas.
 
-</td>
-</tr>
-</table>
+Atualmente, estou construindo minha experiência com projetos acadêmicos e pessoais, buscando evoluir constantemente como desenvolvedor.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:21262d&height=80&section=footer" width="100%" alt="" />
+</details>
+
+<details>
+<summary><b>🇺🇸 English</b></summary>
+
+I'm a Systems Analysis and Development student at FIAP, interested in programming, software development and technology.
+
+I enjoy learning through practical projects, exploring new tools and discovering how different technologies can work together.
+
+I'm currently building my experience through academic and personal projects, constantly looking to grow as a developer.
+
+</details>
+
+<details>
+<summary><b>🇪🇸 Español</b></summary>
+
+Soy estudiante de Análisis y Desarrollo de Sistemas en FIAP, interesado en la programación, el desarrollo de software y la tecnología.
+
+Me gusta aprender a través de proyectos prácticos, explorar nuevas herramientas y descubrir cómo diferentes tecnologías pueden trabajar juntas.
+
+Actualmente estoy desarrollando mi experiencia mediante proyectos académicos y personales, buscando mejorar constantemente como desarrollador.
+
+</details>
+
+---
+
+## <img src="https://img.shields.io/badge/06-LET'S%20CONNECT-FFFFFF?style=flat-square&labelColor=111111" />
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/diego-trujillo-3441b9380/">
+    <img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000" />
+  </a>
+  <a href="https://github.com/diegotrujillo011">
+    <img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Learning, building and evolving — one project at a time.</i>
+  <br />
+  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/25.gif" width="55" alt="Pikachu" />
+</p>
