@@ -1,205 +1,168 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:30363d&height=150&section=header&text=Diego%20Trujillo&fontColor=e6edf3&fontSize=46&fontAlignY=40&animation=fadeIn" alt="Diego Trujillo" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=C9D1D9&center=true&vCenter=true&width=640&height=40&lines=Estudante+de+ADS+na+FIAP;Aprendendo+na+pr%C3%A1tica%2C+um+projeto+por+vez;APIs%2C+bancos+de+dados+e+muito+c%C3%B3digo;Python%2C+Java%2C+SQL+e+agora+React;Desenvolvedor+em+forma%C3%A7%C3%A3o" alt="Estudante de ADS na FIAP | Aprendendo na prática, um projeto por vez | APIs, bancos de dados e muito código" />
-
-<sub>Português (principal) · <a href="#idiomas">English</a> · <a href="#idiomas">Español</a></sub>
-
-</div>
-
-<br />
-
 <table>
 <tr>
 
-<!-- ───────────── BARRA LATERAL ───────────── -->
-<td width="27%" valign="top" align="center">
+<!-- ═════════════ BARRA LATERAL ═════════════ -->
+<td width="27%" valign="top">
 
-<img src="https://github.com/diegotrujillo011.png" width="150" alt="Foto de perfil de Diego Trujillo" />
+<p align="center">
+<img src="https://github.com/diegotrujillo011.png" width="180" alt="Foto de perfil de Diego Trujillo" />
+</p>
 
-<h3>Diego Trujillo</h3>
+<h2>Diego Trujillo</h2>
 
 <sub>@diegotrujillo011</sub>
 
-<br /><br />
+<hr />
 
-<p align="left">
-<b>Formação</b><br />
-Análise e Desenvolvimento de Sistemas, FIAP<br />
-<sub>2º semestre</sub>
+<b>Estudante de ADS · FIAP</b><br />
+<i>Desenvolvedor em formação...</i>
+
+<hr />
+
+<p>
+Brasil<br /><br />
+Análise e Desenvolvimento de Sistemas (FIAP)<br /><br />
+Português · English · Español<br /><br />
+<a href="https://www.linkedin.com/in/diego-trujillo-3441b9380">linkedin.com/in/diego-trujillo-3441b9380</a><br /><br />
+<a href="https://github.com/diegotrujillo011">github.com/diegotrujillo011</a>
 </p>
 
-<p align="left">
-<b>Localização</b><br />
-Brasil
+<p align="center">
+<img src="https://raw.githubusercontent.com/diegotrujillo011/diegotrujillo011/main/assets/pikachu.png" width="120" alt="Pikachu em pixel art" />
 </p>
-
-<p align="left">
-<b>Foco atual</b><br />
-APIs, bancos de dados e front-end com React
-</p>
-
-<p align="left">
-<a href="https://www.linkedin.com/in/diego-trujillo-3441b9380"><img src="https://img.shields.io/badge/LinkedIn-30363d?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/diegotrujillo011"><img src="https://img.shields.io/badge/GitHub-30363d?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png" width="40" alt="Pokébola" />
-<br />
-<sub>Fã de Pokémon, com projetos<br />para provar</sub>
 
 </td>
 
-<!-- ───────────── ÁREA PRINCIPAL ───────────── -->
+<!-- ═════════════ ÁREA PRINCIPAL ═════════════ -->
 <td width="73%" valign="top">
 
-<h3>Sobre mim</h3>
+<!-- Banner de boas-vindas -->
+<table width="100%">
+<tr>
+<td width="12%" align="center">
+<img src="https://raw.githubusercontent.com/diegotrujillo011/diegotrujillo011/main/assets/pokeball.png" width="44" alt="Pokébola" />
+</td>
+<td width="68%">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2500&pause=900&color=C9D1D9&vCenter=true&multiline=true&repeat=true&width=420&height=84&lines=%3E+Bem-vindo+ao+meu+GitHub!;%3E+Explorando+tecnologia%2C+construindo+projetos;%3E+e+aprendendo+algo+novo+todo+dia.+_" alt="Bem-vindo ao meu GitHub! Explorando tecnologia, construindo projetos e aprendendo algo novo todo dia." />
+</td>
+<td width="20%" align="center">
+<img src="https://raw.githubusercontent.com/diegotrujillo011/diegotrujillo011/main/assets/pikachu.png" width="80" alt="Pikachu em pixel art" />
+</td>
+</tr>
+</table>
 
-<p>
-Sou o Diego, estudante do 2º semestre de Análise e Desenvolvimento de Sistemas na FIAP.
-Aprendo construindo: cada checkpoint e cada projeto vira um jeito de entender como as peças se encaixam, seja uma API que responde, um banco que guarda o que importa ou uma tela que mostra o resultado.
+<!-- Números reais do GitHub -->
+<table width="100%">
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdiegotrujillo011&query=%24.public_repos&label=Reposit%C3%B3rios&color=30363d&labelColor=161b22&style=flat-square" alt="Repositórios" /></td>
+<td align="center"><img src="https://img.shields.io/github/followers/diegotrujillo011?label=Seguidores&color=30363d&labelColor=161b22&style=flat-square" alt="Seguidores" /></td>
+<td align="center"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdiegotrujillo011&query=%24.following&label=Seguindo&color=30363d&labelColor=161b22&style=flat-square" alt="Seguindo" /></td>
+</tr>
+</table>
+
+<!-- Contribuições -->
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=diegotrujillo011&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&area=true&area_color=30363d&hide_border=true&radius=10&custom_title=Contribui%C3%A7%C3%B5es" width="100%" alt="Gráfico de contribuições" />
 </p>
-
-<p>
-Gosto de APIs e bancos de dados, e venho saindo de Python e Java em direção a React e TypeScript.
-Quando o projeto é meu, costuma ter Pokémon no meio.
-</p>
-
-<h3>GitHub em números</h3>
 
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=diegotrujillo011&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=9da7b1&icon_color=8b949e&border_radius=10&count_private=true" width="49%" alt="Estatísticas do GitHub" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diegotrujillo011&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=9da7b1&border_radius=10" width="49%" alt="Linguagens mais usadas" />
+<img src="https://streak-stats.demolab.com?user=diegotrujillo011&theme=dark&hide_border=true&background=0d1117&stroke=30363d&ring=8b949e&fire=c9d1d9&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=c9d1d9&sideLabels=9da7b1&dates=6e7681&border_radius=10" width="49%" alt="Sequência de contribuições" />
 </p>
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=diegotrujillo011&theme=dark&hide_border=true&background=0d1117&stroke=30363d&ring=8b949e&fire=c9d1d9&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=c9d1d9&sideLabels=9da7b1&dates=6e7681&border_radius=10" width="100%" alt="Sequência de contribuições" />
-</p>
+<!-- Tecnologias -->
+<h3>Tech Stack</h3>
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=diegotrujillo011&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&area=true&area_color=30363d&hide_border=true&radius=10&custom_title=Gr%C3%A1fico%20de%20contribui%C3%A7%C3%B5es" width="100%" alt="Gráfico de contribuições" />
-</p>
-
-</td>
-</tr>
-</table>
-
-<br />
-
-## Tecnologias
-
-<table>
-<tr>
-<td width="34%" valign="top" align="center">
+<p>
 <b>Base</b><br />
-<sub>o que uso com mais frequência</sub><br /><br />
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" alt="Python, Java, JavaScript, HTML, CSS" /><br />
-<img src="https://skillicons.dev/icons?i=oracle,git,github&theme=dark" alt="Oracle, Git, GitHub" /><br />
-<sub>Python · Java · JavaScript · HTML · CSS<br />SQL / Oracle · APIs · Git e GitHub</sub>
-</td>
-<td width="33%" valign="top" align="center">
+<img src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Java-21262d?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML-21262d?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-21262d?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/SQL%20%2F%20Oracle-21262d?style=flat-square&logo=oracle&logoColor=white" alt="SQL / Oracle" />
+<img src="https://img.shields.io/badge/APIs-21262d?style=flat-square" alt="APIs" />
+<img src="https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-21262d?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+<p>
 <b>Já usei em projetos</b><br />
-<sub>em prática, ainda evoluindo</sub><br /><br />
-<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres&theme=dark" alt="FastAPI, Flask, PostgreSQL" /><br />
-<sub>FastAPI · Flask · PostgreSQL</sub>
-</td>
-<td width="33%" valign="top" align="center">
+<img src="https://img.shields.io/badge/FastAPI-21262d?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Flask-21262d?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+<img src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+</p>
+
+<p>
 <b>Em aprendizado</b><br />
-<sub>o que estou estudando agora</sub><br /><br />
-<img src="https://skillicons.dev/icons?i=react,ts&theme=dark" alt="React, TypeScript" /><br />
-<sub>React · TypeScript</sub>
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+</p>
 
-<br />
+<!-- Projetos -->
+<h3>Featured Projects</h3>
 
-## Projetos em destaque
-
-<table>
+<table width="100%">
 <tr>
 
 <td width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png" width="32" alt="Pokébola" />
-<h3>Pokémon API</h3>
-<p>
-API RESTful para cadastrar os pokémons capturados, com CRUD completo, validação de dados e deploy em Docker. Um front-end em React com visual retrô consome a API e busca imagem, tipos, descrição e som de cada pokémon na PokeAPI.
-</p>
-<p>
-<sub><b>Java 21 · Spring Boot · Oracle · Docker · React · PokeAPI</b></sub>
-</p>
-<p>
-<sub>Checkpoint de Domain Driven Design Using Java (FIAP)</sub>
-</p>
-<p>
-<a href="https://github.com/diegotrujillo011/pokemon-api">Ver repositório</a>
-</p>
+<img src="https://raw.githubusercontent.com/diegotrujillo011/diegotrujillo011/main/assets/pokeball.png" width="36" alt="Pokébola" />
+<br />
+<b><a href="https://github.com/diegotrujillo011/pokemon-api">pokemon-api</a></b>
+<br /><br />
+API RESTful para cadastrar os pokémons capturados, com CRUD completo e deploy em Docker. Um front-end retrô em React consome a API e busca imagem, tipos e som na PokeAPI.
+<br /><br />
+<sub>Java · Spring Boot · Oracle · Docker · React</sub>
 </td>
 
 <td width="33%" valign="top">
-<h3>⚽ CP5 Futebol</h3>
-<p>
-Pipeline em Python que busca os jogos do Brasileirão na API da ESPN, trata os dados e salva no Oracle. A partir do banco, o programa monta a classificação e permite navegar pelas rodadas e buscar partidas por time.
-</p>
-<p>
-<sub><b>Python · requests · API da ESPN · Oracle</b></sub>
-</p>
-<p>
-<sub>Checkpoint de Computational Thinking using Python (FIAP)</sub>
-</p>
-<p>
-<a href="https://github.com/diegotrujillo011/cp5_futebol">Ver repositório</a>
-</p>
+<img src="https://raw.githubusercontent.com/diegotrujillo011/diegotrujillo011/main/assets/soccer.png" width="36" alt="Bola de futebol" />
+<br />
+<b><a href="https://github.com/diegotrujillo011/cp5_futebol">cp5_futebol</a></b>
+<br /><br />
+Pipeline que busca os jogos do Brasileirão na API da ESPN e salva no Oracle. Monta a classificação e deixa navegar pelas rodadas e buscar partidas por time.
+<br /><br />
+<sub>Python · requests · API da ESPN · Oracle</sub>
 </td>
 
 <td width="33%" valign="top">
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/master-ball.png" width="32" alt="Master Ball" />
-<h3>Pokémon 14-0</h3>
-<p>
-Jogo web em que você monta um time de 6 Pokémon por draft aleatório e enfrenta 13 treinadores, de Líderes de Ginásio ao Campeão, em batalhas automáticas simuladas pelo Pokémon Showdown. Feito em dupla com Enzo Nukui.
-</p>
-<p>
-<sub><b>React · TypeScript · FastAPI · PostgreSQL · Node.js · Docker</b></sub>
-</p>
-<p>
-<a href="https://github.com/diegotrujillo011/pokemon-14-0">Ver repositório</a> · <a href="https://pokemon-14-0.vercel.app">Jogar</a>
-</p>
+<img src="https://raw.githubusercontent.com/diegotrujillo011/diegotrujillo011/main/assets/pokeball.png" width="36" alt="Pokébola" />
+<br />
+<b><a href="https://github.com/diegotrujillo011/pokemon-14-0">pokemon-14-0</a></b>
+<br /><br />
+Jogo web: draft de 6 Pokémon e 13 batalhas automáticas contra treinadores, simuladas pelo Pokémon Showdown. Feito em dupla com Enzo Nukui. <a href="https://pokemon-14-0.vercel.app">Jogar</a>
+<br /><br />
+<sub>React · TypeScript · FastAPI · PostgreSQL · Node.js</sub>
 </td>
 
 </tr>
 </table>
 
-<br />
+<!-- Idiomas -->
+<table width="100%">
+<tr>
 
-## Idiomas
+<td width="33%" valign="top">
+<b>🇧🇷 Português</b>
+<br /><br />
+<sub>Estudante de ADS na FIAP, no 2º semestre. Aprendo na prática, com APIs, bancos de dados e projetos próprios, e gosto de transformar cada checkpoint em algo que funciona.</sub>
+</td>
 
-<details open>
-<summary><b>Português</b></summary>
-<br />
+<td width="33%" valign="top">
+<b>🇺🇸 English</b>
+<br /><br />
+<sub>Systems Analysis and Development student at FIAP, in my second semester. I learn by building, with APIs, databases and side projects, and I like turning every assignment into something that works.</sub>
+</td>
 
-Olá! Eu sou o Diego, estudante de Análise e Desenvolvimento de Sistemas na FIAP. Estou no 2º semestre e aprendo na prática, transformando cada projeto em uma oportunidade de entender melhor como software, APIs e bancos de dados funcionam juntos. Se você quiser conversar sobre tecnologia, projetos ou oportunidades, me chame no [LinkedIn](https://www.linkedin.com/in/diego-trujillo-3441b9380).
+<td width="33%" valign="top">
+<b>🇪🇸 Español</b>
+<br /><br />
+<sub>Estudiante de Análisis y Desarrollo de Sistemas en la FIAP, en el segundo semestre. Aprendo haciendo, con APIs, bases de datos y proyectos propios, y me gusta convertir cada tarea en algo que funciona.</sub>
+</td>
 
-</details>
+</tr>
+</table>
 
-<details>
-<summary><b>English</b></summary>
-<br />
-
-Hi! I'm Diego, a Systems Analysis and Development student at FIAP, in Brazil. I'm in my second semester and I learn by building: each project is a chance to understand how software, APIs and databases work together. Right now I'm moving from Python and Java toward React and TypeScript. If you'd like to talk about tech, projects or opportunities, reach out on [LinkedIn](https://www.linkedin.com/in/diego-trujillo-3441b9380).
-
-</details>
-
-<details>
-<summary><b>Español</b></summary>
-<br />
-
-¡Hola! Soy Diego, estudiante de Análisis y Desarrollo de Sistemas en la FIAP, en Brasil. Estoy en el segundo semestre y aprendo haciendo: cada proyecto es una oportunidad para entender mejor cómo funcionan juntos el software, las APIs y las bases de datos. Ahora estoy pasando de Python y Java a React y TypeScript. Si quieres hablar de tecnología, proyectos u oportunidades, escríbeme por [LinkedIn](https://www.linkedin.com/in/diego-trujillo-3441b9380).
-
-</details>
-
-<br />
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:30363d,100:0d1117&height=90&section=footer" width="100%" alt="" />
-</div>
+</td>
+</tr>
+</table>
