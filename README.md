@@ -1,241 +1,171 @@
-<!--
-  DIEGO TRUJILLO | GITHUB PROFILE README
-  Monochrome dashboard — black, white and gray
--->
+<div align="center">
 
-<table>
-<tr>
-<td width="28%" valign="top" align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ED145B,100:0D1117&height=180&section=header&text=Diego%20Trujillo&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20ADS%20•%20FIAP%20•%20São%20Paulo&descAlignY=62&descAlign=50" />
 
-<img src="https://github.com/diegotrujillo011.png" width="180" style="border-radius:50%;" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=ED145B&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Diego+%F0%9F%91%8B;Hello!+I'm+Diego+%F0%9F%91%8B;%C2%A1Hola!+Soy+Diego+%F0%9F%91%8B)](https://git.io/typing-svg)
 
-# Diego Trujillo
+**Desenvolvedor em formação · Developer in progress · Desarrollador en formación**
 
-@diegotrujillo011
+[![FIAP](https://img.shields.io/badge/FIAP-ADS-ED145B?style=for-the-badge)](https://www.fiap.com.br/)
+[![Open to Work](https://img.shields.io/badge/Open_to-Estágio_%2F_Internship-2EA043?style=for-the-badge)](https://www.linkedin.com/in/diego-trujillo-3441b9380/)
+[![São Paulo](https://img.shields.io/badge/São_Paulo-SP-0D1117?style=for-the-badge)](https://github.com/diegotrujillo011)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Diego_Trujillo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-trujillo-3441b9380/)
+[![Profile Views](https://komarev.com/ghpvc/?username=diegotrujillo011&color=ED145B&style=flat-square)](https://github.com/diegotrujillo011)
 
-**ADS Student · FIAP**
-
-Developer in progress.
+</div>
 
 ---
 
-📍 Brazil
+## 🌍 Sobre mim · About Me · Sobre mí
 
-🎓 Análise e Desenvolvimento de Sistemas
+| 🇧🇷 Português | 🇺🇸 English | 🇪🇸 Español |
+|---|---|---|
+| Olá! Sou o Diego, estudante de **Análise e Desenvolvimento de Sistemas na FIAP**, 2º semestre, com formatura em dez/2027. | Hi! I'm Diego, a **Systems Analysis and Development student at FIAP**, 2nd semester, graduating in Dec/2027. | ¡Hola! Soy Diego, estudiante de **Análisis y Desarrollo de Sistemas en FIAP**, 2º semestre, con graduación en dic/2027. |
+| Aprendo programando de verdade: front-end, back-end, APIs e bancos de dados, em projetos acadêmicos e pessoais. | I learn by building for real: front-end, back-end, APIs and databases, in academic and personal projects. | Aprendo programando de verdad: front-end, back-end, APIs y bases de datos, en proyectos académicos y personales. |
+| Estou buscando meu **primeiro estágio em TI** para crescer em um time de verdade. | I'm looking for my **first IT internship** to grow in a real team. | Estoy buscando mi **primera pasantía en TI** para crecer en un equipo real. |
 
-🌐 Portuguese · English · Spanish
+<div align="center">
 
-<a href="https://www.linkedin.com/in/diego-trujillo-3441b9380/">
-<img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000" />
-</a>
+🎓 **FIAP · ADS — 2º semestre · dez/2027** &nbsp;·&nbsp; 📍 **São Paulo, SP** &nbsp;·&nbsp; 💼 **Estágio em TI · Presencial / Híbrido**
 
-<a href="https://github.com/diegotrujillo011">
-<img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
-</a>
-
-</td>
-
-<td width="72%" valign="top">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=FFFFFF&background=0D1117&center=false&vCenter=true&width=650&height=100&lines=Welcome+to+my+GitHub!;Building+projects+and+learning;Turning+ideas+into+code." alt="Animated welcome banner" />
-
-<h2>Welcome to my GitHub Hub</h2>
-
-<p>Exploring technology, developing projects and constantly learning new things.</p>
-
-<p>
-  <img src="https://img.shields.io/badge/FIAP-Student-FFFFFF?style=flat-square&labelColor=111111" />
-  <img src="https://img.shields.io/badge/ADS-2nd%20Semester-FFFFFF?style=flat-square&labelColor=111111" />
-  <img src="https://img.shields.io/badge/Developer-In%20Progress-FFFFFF?style=flat-square&labelColor=111111" />
-</p>
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-## <img src="https://img.shields.io/badge/01-ABOUT%20ME-FFFFFF?style=flat-square&labelColor=111111" />
+## 🛠️ Tech Stack · Stack Técnica · Stack Técnica
 
-Olá! Sou o Diego, estudante de **Análise e Desenvolvimento de Sistemas na FIAP**.
+<div align="center">
 
-Tenho interesse em desenvolvimento de software e gosto de aprender colocando a mão na massa. Ao longo da minha formação, venho desenvolvendo projetos acadêmicos e pessoais que me permitem explorar diferentes tecnologias, trabalhar com APIs, bancos de dados e desenvolvimento de aplicações.
+### 💻 Linguagens · Languages · Lenguajes
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-Atualmente, estou ampliando meus conhecimentos em Python, Java, desenvolvimento web e integração de sistemas.
+### 🎨 Front-end
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-Acredito que cada projeto é uma oportunidade de aprender algo novo e evoluir como desenvolvedor.
+### ⚙️ Back-end, Dados & Ferramentas · Data & Tools · Datos y Herramientas
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-C74634?style=for-the-badge&logo=oracle&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
----
+*Tecnologias usadas em projetos acadêmicos e pessoais, em diferentes níveis — sempre aprendendo.*
+*Technologies used in academic and personal projects, at different levels — always learning.*
+*Tecnologías usadas en proyectos académicos y personales, en diferentes niveles — siempre aprendiendo.*
 
-## <img src="https://img.shields.io/badge/02-GITHUB%20STATISTICS-FFFFFF?style=flat-square&labelColor=111111" />
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=diegotrujillo011&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BDBDBD&icon_color=FFFFFF&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diegotrujillo011&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BDBDBD" />
-</p>
-
-<p align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=diegotrujillo011&theme=transparent&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=BDBDBD&dates=888888" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=diegotrujillo011&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" />
-</p>
-
----
-
-## <img src="https://img.shields.io/badge/03-TECH%20STACK-FFFFFF?style=flat-square&labelColor=111111" />
-
-### Programming languages
-
-<p>
-  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=FFFFFF" />
-</p>
-
-### Front-end
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Tailwind-111111?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF" />
-</p>
-
-### Back-end, databases & tools
-
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Spring_Boot-111111?style=for-the-badge&logo=springboot&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Oracle-111111?style=for-the-badge&logo=oracle&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-</p>
-
-<sub>Technologies used in academic and personal projects, with different levels of experience. Always learning and improving.</sub>
+</div>
 
 ---
 
-## <img src="https://img.shields.io/badge/04-FEATURED%20PROJECTS-FFFFFF?style=flat-square&labelColor=111111" />
+## ⭐ Projetos em Destaque · Featured Projects · Proyectos Destacados
 
-<table>
-<tr>
-<td width="33%" valign="top">
+### 🚗 [carisma-automoveis-v2](https://github.com/diegotrujillo011/carisma-automoveis-v2)
 
-<h3>Pokémon API</h3>
+🇧🇷 Site institucional + catálogo de veículos, com filtros, busca, ordenação, página de detalhes, FAQ e contato. Projeto de estudo/protótipo — veículos, preços e fotos são dados demonstrativos.
+🇺🇸 Institutional website + vehicle catalog, with filters, search, sorting, vehicle details, FAQ and contact. Study/prototype project — vehicles, prices and photos are demo data.
+🇪🇸 Sitio institucional + catálogo de vehículos, con filtros, búsqueda, ordenación, detalle, FAQ y contacto. Proyecto de estudio/prototipo — vehículos, precios y fotos son datos de demostración.
 
-<a href="https://github.com/diegotrujillo011/pokemon-api">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
-</a>
+`React` `TypeScript` `Vite`
 
-A Pokémon management application with a REST API built using Java and Spring Boot, connected to an Oracle database.
+---
 
-Features a React front-end integrated with PokéAPI.
+### ⚔️ [pokemon-14-0](https://github.com/diegotrujillo011/pokemon-14-0) · [▶ Live Demo](https://pokemon-14-0.vercel.app)
 
-**Technologies**
+🇧🇷 Jogo web: monte um time de 6 Pokémon e enfrente 13 batalhas automáticas contra Líderes de Ginásio, a Elite dos Quatro e o Campeão, com motor de batalha, ranking e Hall da Fama.
+🇺🇸 Web game: draft a team of 6 Pokémon and face 13 automated battles against Gym Leaders, the Elite Four and the Champion, with a battle engine, rankings and Hall of Fame.
+🇪🇸 Juego web: arma un equipo de 6 Pokémon y enfrenta 13 batallas automáticas contra Líderes de Gimnasio, el Alto Mando y el Campeón, con motor de batalla, ranking y Salón de la Fama.
 
-`Java` `Spring Boot` `React` `Oracle` `Docker`
+`React 19` `TypeScript` `Vite` `FastAPI` `PostgreSQL` `Node.js`
 
-</td>
-<td width="33%" valign="top">
+---
 
-<h3>CP5 Futebol</h3>
+### 📦 [pokemon-api](https://github.com/diegotrujillo011/pokemon-api) · [▶ Live API](https://pokemon-api-rm570147.onrender.com/pokemon)
 
-<a href="https://github.com/diegotrujillo011/cp5_futebol">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
-</a>
+🇧🇷 API REST em Java/Spring Boot para cadastrar Pokémons capturados, com CRUD completo, validação, Oracle e deploy com Docker no Render. Front-end React integrado à PokéAPI.
+🇺🇸 REST API in Java/Spring Boot to register captured Pokémon, with full CRUD, validation, Oracle and Docker deploy on Render. React front-end integrated with PokéAPI.
+🇪🇸 API REST en Java/Spring Boot para registrar Pokémon capturados, con CRUD completo, validación, Oracle y deploy con Docker en Render. Front-end React integrado a PokéAPI.
 
-A Python project that collects Brazilian football match data from ESPN and stores it in an Oracle database.
+*Checkpoint 6 — Domain Driven Design using Java · FIAP*
 
-Includes match navigation, team searches and league standings.
+`Java` `Spring Boot` `Oracle` `Docker` `React` `Render`
 
-**Technologies**
+> ⚠️ 🇧🇷 A API está no plano gratuito do Render — o primeiro acesso pode levar até 1 minuto.
+> ⚠️ 🇺🇸 The API runs on Render's free plan — the first request can take up to 1 minute.
+> ⚠️ 🇪🇸 La API está en el plan gratuito de Render — la primera solicitud puede tardar hasta 1 minuto.
+
+---
+
+### ⚽ [cp5_futebol](https://github.com/diegotrujillo011/cp5_futebol)
+
+🇧🇷 Pipeline em Python que coleta dados do Brasileirão na ESPN e salva no Oracle, com navegação por partidas, busca por times e classificação.
+🇺🇸 Python pipeline that collects Brasileirão match data from ESPN and stores it in Oracle, with match navigation, team search and league standings.
+🇪🇸 Pipeline en Python que recopila datos del Brasileirão desde ESPN y los guarda en Oracle, con navegación por partidos, búsqueda por equipos y clasificación.
 
 `Python` `Requests` `ESPN API` `Oracle SQL`
 
-</td>
-<td width="33%" valign="top">
+---
 
-<h3>Pokémon 14-0</h3>
+## 📊 GitHub Stats · Estatísticas · Estadísticas
 
-<a href="https://github.com/diegotrujillo011/pokemon-14-0">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
-</a>
+<div align="center">
 
-A Pokémon draft and battle challenge developed with a friend. Build a team of six Pokémon and face 13 consecutive battles.
+![Diego's GitHub stats](https://github-readme-stats.vercel.app/api?username=diegotrujillo011&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BDBDBD&icon_color=ED145B&include_all_commits=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=diegotrujillo011&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=BDBDBD)
 
-Includes an automated battle engine, rankings and Hall of Fame.
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=diegotrujillo011&theme=transparent&hide_border=true&background=0D1117&ring=ED145B&fire=ED145B&currStreakLabel=FFFFFF&sideLabels=BDBDBD&dates=888888)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=diegotrujillo011&bg_color=0D1117&color=ED145B&line=ED145B&point=FFFFFF&area=true&hide_border=true)
 
-**Technologies**
-
-`Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `Node.js`
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <a href="https://pokemon-14-0.vercel.app/">
-    <img src="https://img.shields.io/badge/PLAY%20POK%C3%89MON%2014--0-FFFFFF?style=for-the-badge&logo=vercel&logoColor=000000" />
-  </a>
-</p>
+</div>
 
 ---
 
-## <img src="https://img.shields.io/badge/05-LANGUAGES-FFFFFF?style=flat-square&labelColor=111111" />
+## 🎓 Certificações & Cursos · Certifications & Courses · Certificaciones y Cursos
 
-<details open>
-<summary><b>🇧🇷 Português</b></summary>
+**FIAP Nano Courses — 80h cada · each · cada uno**
+- Formação Social e Sustentabilidade — mar/2026
+- Front End — abr/2026
+- Python Development — mai/2026
 
-Sou estudante de Análise e Desenvolvimento de Sistemas na FIAP, interessado em programação, desenvolvimento de software e tecnologia.
-
-Gosto de aprender por meio de projetos práticos, explorar novas ferramentas e descobrir como diferentes tecnologias podem trabalhar juntas.
-
-Atualmente, estou construindo minha experiência com projetos acadêmicos e pessoais, buscando evoluir constantemente como desenvolvedor.
-
-</details>
-
-<details>
-<summary><b>🇺🇸 English</b></summary>
-
-I'm a Systems Analysis and Development student at FIAP, interested in programming, software development and technology.
-
-I enjoy learning through practical projects, exploring new tools and discovering how different technologies can work together.
-
-I'm currently building my experience through academic and personal projects, constantly looking to grow as a developer.
-
-</details>
-
-<details>
-<summary><b>🇪🇸 Español</b></summary>
-
-Soy estudiante de Análisis y Desarrollo de Sistemas en FIAP, interesado en la programación, el desarrollo de software y la tecnología.
-
-Me gusta aprender a través de proyectos prácticos, explorar nuevas herramientas y descubrir cómo diferentes tecnologías pueden trabajar juntas.
-
-Actualmente estoy desarrollando mi experiencia mediante proyectos académicos y personales, buscando mejorar constantemente como desarrollador.
-
-</details>
+**Alura — 11 cursos concluídos em 2026 · 11 courses completed in 2026 · 11 cursos completados en 2026**
+- Praticando Python: listas/tuplas, Strings & Regex, laços, condicionais
+- Figma: conhecendo o programa, componentes, prototipação, Figma Buzz & Slides
+- Lógica de programação com JavaScript · Começando em Programação · Oratória para líderes
 
 ---
 
-## <img src="https://img.shields.io/badge/06-LET'S%20CONNECT-FFFFFF?style=flat-square&labelColor=111111" />
+## 🗣️ Idiomas · Languages · Idiomas
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/diego-trujillo-3441b9380/">
-    <img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000" />
-  </a>
-  <a href="https://github.com/diegotrujillo011">
-    <img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
-  </a>
-</p>
+| | |
+|---|---|
+| 🇧🇷 **Português** | Nativo · Native · Nativo |
+| 🇺🇸 **English** | Avançado — TOEFL Junior 845 (2023) · Advanced · Avanzado |
+| 🇪🇸 **Español** | Intermediário · Intermediate · Intermedio |
 
-<p align="center">
-  <i>Learning, building and evolving — one project at a time.</i>
-  <br />
-  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/25.gif" width="55" alt="Pikachu" />
-</p>
+---
+
+## 📫 Vamos nos conectar? · Let's connect · ¿Conectamos?
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Diego_Trujillo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-trujillo-3441b9380/)
+[![GitHub](https://img.shields.io/badge/GitHub-diegotrujillo011-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/diegotrujillo011)
+
+*Learning, building and evolving — one project at a time.*
+*Aprendendo, construindo e evoluindo — um projeto de cada vez.*
+*Aprendiendo, construyendo y evolucionando — un proyecto a la vez.*
+
+![Pikachu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/25.gif)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:ED145B&height=120&section=footer" />
